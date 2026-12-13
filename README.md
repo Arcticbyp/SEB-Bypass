@@ -12,7 +12,3 @@ You can download the release which contains everything you need, already compile
 
 ### Common Issues
 A big red screen/SEB crashess: make sure you compiled in debug x64, I honestly have no clue why release functions that way.
-
-### Showcase
-<img width="1919" height="1079" alt="SEB" src="https://github.com/user-attachments/assets/d6abcb2e-9f83-48e7-9b2e-d7a3b18de7fd" />
-
